@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ciné Catalogue</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Ciné Catalogue</h1>
+    <p>Trouve le film qu'il te faut.</p>
+  </header>
+
+  <main>
+    <input type="search" id="recherche" placeholder="Rechercher un film...">
+    <div class="filtres">
+      <button class="filtre actif" data-genre="tous">Tous</button>
+      <button class="filtre" data-genre="action">Action</button>
+      <button class="filtre" data-genre="comedie">Comédie</button>
+      <button class="filtre" data-genre="drame">Drame</button>
+    </div>
+
+    <section class="films">
+      <article class="film" data-genre="action">
+        <h2>Gladiator</h2>
+        <p>Action · 2h35</p>
+        <p>Un général trahi devient gladiateur pour se venger.</p>
+      </article>
+      <article class="film" data-genre="comedie">
+        <h2>Intouchables</h2>
+        <p>Comédie · 1h52</p>
+        <p>L'amitié inattendue entre un homme riche et son aide à domicile.</p>
+      </article>
+      <article class="film" data-genre="drame">
+        <h2>Les Évadés</h2>
+        <p>Drame · 2h22</p>
+        <p>Un homme condamné à tort garde l'espoir en prison.</p>
+      </article>
+      <article class="film" data-genre="action">
+        <h2>Mad Max: Fury Road</h2>
+        <p>Action · 2h00</p>
+        <p>Une poursuite folle à travers le désert.</p>
+      </article>
+      <article class="film" data-genre="comedie">
+        <h2>La Cité de la peur</h2>
+        <p>Comédie · 1h40</p>
+        <p>Une attachée de presse et un tueur mystérieux au festival de Cannes.</p>
+      </article>
+      <article class="film" data-genre="drame">
+        <h2>Forrest Gump</h2>
+        <p>Drame · 2h22</p>
+        <p>Un homme simple traverse l'histoire de l'Amérique.</p>
+      </article>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
